@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Merlin Academy | Book One, News &amp; Magical Equipment</title>
+  <meta
+    name="description"
+    content="Official home of Modern Merlin Academy: The Search for the Chosen One by Michael J. Maglione, Academy dispatches, Quest 001, and Modern Merlin Co. magical equipment."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background starfield & arcane glow -->
+  <div class="arcane-bg" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Modern Merlin Academy Home">
+        <span class="brand-emblem" id="nav-emblem">
+          <!-- Automatically replaced if assets/logo.png is placed in website/assets/ -->
+          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" stroke="#C6A365" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.55" />
+            <!-- Crossed wands -->
+            <line x1="16" y1="50" x2="48" y2="28" stroke="#C6A365" stroke-width="2.4" stroke-linecap="round" />
+            <line x1="48" y1="50" x2="16" y2="28" stroke="#C6A365" stroke-width="2.4" stroke-linecap="round" />
+            <!-- Wand sparks -->
+            <circle cx="16" cy="28" r="2.2" fill="#E9E1D3" />
+            <circle cx="48" cy="28" r="2.2" fill="#E9E1D3" />
+            <!-- Battered wizard hat -->
+            <path d="M14 34C22 31 42 31 50 34C46 37 18 37 14 34Z" fill="#203657" stroke="#C6A365" stroke-width="1.8" />
+            <path d="M22 32L31 11L37 17L42 32" fill="#203657" stroke="#C6A365" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M24 27.5C29 26 35 26 40 27.5" stroke="#C6A365" stroke-width="1.8" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Modern Merlin</span>
+          <span class="brand-sub">Academy &amp; Co.</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#book">Book One</a>
+        <a href="#excerpt">Read Ch. 1</a>
+        <a href="#quest">Quest 001</a>
+        <a href="#news">News</a>
+        <a href="#shop">Equipment Shop</a>
+        <a href="#author">Author</a>
+        <a
+          href="https://a.co/d/07OVsqXn"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm"
+        >
+          Order Book One
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / BOOK ONE SHOWCASE -->
+    <section class="hero" id="book">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">✦ Modern Merlin Academy • Book One ✦</p>
+          <h1>The Search for the Chosen One</h1>
+          <p class="hero-tagline">
+            <em>“The Chosen One was never just one. The Chosen are those who choose to rise.”</em>
+          </p>
+          <p class="hero-lead">
+            Eleven days into Modern Merlin Academy, Elias Crowe finds a dark door that wasn’t there yesterday—and a voice behind it that already knows his name. When the warning bells ring for the first time in two hundred and nineteen years, Elias, Finn, Mara, and a fierce white wolf named Charles must face an ancient enemy who believes magic should obey a single will.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://a.co/d/07OVsqXn"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-lg"
+            >
+              Order on Amazon KDP
+            </a>
+            <a href="#excerpt" class="btn btn-outline btn-lg">
+              Read Chapter One Free
+            </a>
+          </div>
+
+          <div class="book-specs">
+            <div class="spec-pill">
+              <strong>242</strong>
+              <span>Pages (6&quot; × 9&quot;)</span>
+            </div>
+            <div class="spec-pill">
+              <strong>20</strong>
+              <span>Chapters</span>
+            </div>
+            <div class="spec-pill">
+              <strong>RPG</strong>
+              <span>XP &amp; Quest 001 Inside</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Book Cover Showcase (auto-loads assets/book-one-cover.jpg when added) -->
+        <div class="hero-visual">
+          <div class="book-stage">
+            <div class="book-glow" aria-hidden="true"></div>
+            <div class="book-3d" id="book-cover-frame">
+              <div class="book-spine" aria-hidden="true">
+                <span>MODERN MERLIN ACADEMY</span>
+              </div>
+              <div class="book-front" id="book-front">
+                <!-- Fallback collector's cover until assets/book-one-cover.jpg is dropped in -->
+                <div class="fallback-cover">
+                  <span class="cover-ornament">✦ BOOK ONE ✦</span>
+                  <div class="cover-crest">
+                    <svg viewBox="0 0 80 80" width="76" height="76" fill="none" aria-hidden="true">
+                      <circle cx="40" cy="40" r="36" stroke="#C6A365" stroke-width="1.4" opacity="0.65" />
+                      <circle cx="40" cy="40" r="30" stroke="#C6A365" stroke-width="0.9" stroke-dasharray="2 4" opacity="0.6" />
+                      <line x1="20" y1="62" x2="60" y2="34" stroke="#C6A365" stroke-width="2.6" stroke-linecap="round" />
+                      <line x1="60" y1="62" x2="20" y2="34" stroke="#C6A365" stroke-width="2.6" stroke-linecap="round" />
+                      <path d="M18 42C28 38 52 38 62 42C57 46 23 46 18 42Z" fill="#191919" stroke="#C6A365" stroke-width="2" />
+                      <path d="M27 39L39 13L47 21L53 39" fill="#191919" stroke="#C6A365" stroke-width="2" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div class="cover-titles">
+                    <span class="cover-series">MODERN MERLIN</span>
+                    <span class="cover-academy">ACADEMY</span>
+                    <span class="cover-divider"></span>
+                    <span class="cover-subtitle">The Search for the Chosen One</span>
+                  </div>
+                  <span class="cover-author">MICHAEL J. MAGLIONE</span>
+                </div>
+              </div>
+            </div>
+            <p class="stage-caption">Paperback Edition • Includes the Interactive Search Journal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE FELLOWSHIP / CHARACTERS -->
+    <section class="section fellowship-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The Fellowship</p>
+          <h2>No One Shall Guard the World Alone</h2>
+          <p class="section-sub">
+            Three first-years, one ancient wolf, and an academy full of secrets. Choice stays at the center of every spell and every level earned.
+          </p>
+        </div>
+
+        <div class="card-grid four-col">
+          <article class="lore-card">
+            <span class="path-tag path-crown">Crown Path</span>
+            <h3>Elias Crowe</h3>
+            <p>
+              Still trying to light a candlestick without scorching his sleeve when an impossible black door calls his name. Learns that leadership isn’t carrying everything alone.
+            </p>
+            <div class="card-stat">Level 2 Unlock: <span>Sense Magic</span></div>
+          </article>
+
+          <article class="lore-card">
+            <span class="path-tag path-sword">Sword Path</span>
+            <h3>Finn Mercer</h3>
+            <p>
+              Pocket full of oat biscuits, quick with a joke when his knees are shaking, and always first to step between his friends and trouble—or befriend a baby owlbear.
+            </p>
+            <div class="card-stat">Level 2 Unlock: <span>Minor Healing</span></div>
+          </article>
+
+          <article class="lore-card">
+            <span class="path-tag path-key">Key Path</span>
+            <h3>Mara Vale</h3>
+            <p>
+              Ink-stained margins, sharp instincts, and a mind built for old wards and hidden archives. Discovers that knowing when <em>not</em> to open a door takes the hardest courage of all.
+            </p>
+            <div class="card-stat">Level 2 Unlock: <span>Magic Missile</span></div>
+          </article>
+
+          <article class="lore-card">
+            <span class="path-tag path-wolf">Guardian Familiar</span>
+            <h3>Charles</h3>
+            <p>
+              A massive white wolf with eyes like lightning trapped beneath ice. He remembers the Hollow King from two centuries ago—and refuses to watch another generation fall alone.
+            </p>
+            <div class="card-stat">Bond: <span>Ancient Oath</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE CHAPTER ONE EXCERPT -->
+    <section class="section excerpt-section" id="excerpt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Step Inside the Castle</p>
+          <h2>Read the Opening of Chapter One</h2>
+          <p class="section-sub">
+            A taste of <em>The Door That Wasn’t There</em>—straight from the print edition.
+          </p>
+        </div>
+
+        <div class="parchment-sheet">
+          <div class="parchment-header">
+            <span class="chapter-num">CHAPTER ONE</span>
+            <h3>The Door That Wasn’t There</h3>
+          </div>
+
+          <div class="excerpt-body" id="excerpt-body">
+            <p>
+              Elias Crowe had been at Modern Merlin Academy for eleven days. Long enough to stop trusting the staircases, steer clear of anything on his plate that wiggled, and figure out that asking the wrong question could get you into real trouble. Nobody ever bothered to explain which questions those were.
+            </p>
+            <p>
+              He still couldn’t sleep through the bells. Most nights he just lay there in the dark, waiting for a sound nobody else seemed to hear.
+            </p>
+            <p>
+              At eleven minutes past midnight, a single low note rolled through the dormitory wall. He felt it in his ribs more than his ears, dull and buried deep under layers of stone, and it cut off before he could even be sure he hadn’t imagined it. Across the room, Finn Mercer was dead to the world with one arm dangling off the mattress. Finn could sleep through anything. Elias had watched him doze right through an actual thunderstorm inside the dining hall fireplace their first week.
+            </p>
+
+            <div class="excerpt-more" id="excerpt-more" hidden>
+              <p>
+                Elias pushed himself up on one elbow and listened. Nothing came back except the creak of the rafters. The note had come from the western tower again.
+              </p>
+              <p>
+                He’d heard the exact same bell two nights ago while rereading his mother’s letter. The paper was tucked under his pillow now, soft along the folds from how many times he’d opened it. Nothing in it was bad, which was almost the problem. Everyone back home sounded completely sure he fit right in here. His dad had even bragged to the town baker about Elias getting a wand. Neither of them had seen him spend forty minutes in Charmwork yesterday trying to light a single candlestick, only to scorch the cuff of his own sleeve while two rows over a girl with dark braids floated six glowing lanterns without looking up from her notes. Reading his mom’s proud, slanted handwriting made his chest tighten. He couldn’t decide if it made him feel better or just gave him one more way to let them down.
+              </p>
+              <p>
+                On the back of the page, his mom had sketched a tiny picture of the kitchen window. It was an awful drawing. The window looked more like a barn door, and the dog underneath it looked like a loaf of bread with floppy ears. Still, Elias had stared at it so long he could practically hear the kettle whistling on the stove.
+              </p>
+              <p>
+                A floorboard popped on the other side of the room. Finn rolled over and mumbled into his pillow, “If that’s the wardrobe again, tell it I already paid the rent.”
+              </p>
+              <p class="excerpt-cliffhanger">
+                ✦ &nbsp; ✦ &nbsp; ✦
+              </p>
+              <p class="excerpt-cta-note">
+                Want to find out what’s behind the door—and why a white wolf in the Thornwood starts running toward the castle?
+              </p>
+            </div>
+          </div>
+
+          <div class="parchment-actions">
+            <button type="button" class="btn btn-dark" id="toggle-excerpt-btn">
+              Keep Reading
+            </button>
+            <a
+              href="https://a.co/d/07OVsqXn"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold"
+            >
+              Get the Full Book on Amazon
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SEARCH JOURNAL / QUEST 001 + D20 ROLLER -->
+    <section class="section quest-section" id="quest">
+      <div class="container quest-grid">
+        <div class="quest-copy">
+          <p class="eyebrow">✦ The Search Journal ✦</p>
+          <h2>Your Training Begins Here</h2>
+          <p>
+            At the end of Book One, twenty-four green Search Journals leave Modern Merlin Academy to find new guardians out in the real world. The final pages of the paperback become <strong>your own Initiate Record and Quest 001</strong>.
+          </p>
+          <div class="quest-box">
+            <h4>Quest 001: The First Step</h4>
+            <ul>
+              <li><strong>Objective:</strong> Step beyond your ordinary routine—explore somewhere new, or choose one deliberate act of courage or kindness today.</li>
+              <li><strong>Reward:</strong> +25 XP &nbsp;•&nbsp; <strong>Party Bonus:</strong> Bring a friend or family member (+10 XP)</li>
+              <li><strong>Secret Objective:</strong> Notice one detail you would have missed if you’d stayed where it was comfortable.</li>
+            </ul>
+          </div>
+          <a
+            href="mailto:modernmerlinacademy@gmail.com?subject=My%20Quest%20001%20Report%20for%20the%20Council"
+            class="btn btn-outline"
+          >
+            Send Your Quest 001 Report to the Council
+          </a>
+        </div>
+
+        <div class="d20-card">
+          <span class="d20-label">Optional Roll for Destiny</span>
+          <h3>Roll the Academy D20</h3>
+          <p class="d20-intro">
+            Not to decide your fate—just to invite a spark of surprise into your day before you start Quest 001.
+          </p>
+
+          <button type="button" class="d20-die-btn" id="d20-btn" aria-label="Roll a twenty-sided die">
+            <svg class="d20-svg" viewBox="0 0 120 120" width="116" height="116" aria-hidden="true">
+              <polygon
+                points="60,6 108,33 108,87 60,114 12,87 12,33"
+                fill="#203657"
+                stroke="#C6A365"
+                stroke-width="3"
+              />
+              <polygon
+                points="60,18 96,38 96,82 60,102 24,82 24,38"
+                fill="none"
+                stroke="#C6A365"
+                stroke-width="1.2"
+                opacity="0.55"
+              />
+            </svg>
+            <span class="d20-number" id="d20-number">20</span>
+          </button>
+
+          <div class="d20-result" id="d20-result" aria-live="polite">
+            <strong id="d20-title">Click the Die to Roll</strong>
+            <p id="d20-text">Your fate stays in your own hands—roll to spark today’s quest.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMY DISPATCHES / NEWS -->
+    <section class="section news-section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Academy Dispatches</p>
+          <h2>News, Book Two &amp; Upcoming Drops</h2>
+          <p class="section-sub">
+            Follow the road ahead—Book One updates, Book Two &amp; Adventure Journal milestones, and Modern Merlin Co. releases.
+          </p>
+        </div>
+
+        <div class="card-grid three-col" id="news-grid">
+          <!-- Populated from site-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- MODERN MERLIN CO. EQUIPMENT SHOP -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">✦ Modern Merlin Co. ✦</p>
+          <h2>The Equipment Shop</h2>
+          <p class="section-sub">
+            <em>Magical equipment for everyday adventures.</em> Our first batch of spell stickers and collectible 5-panel rope hats are in the works—get notified the moment they land.
+          </p>
+        </div>
+
+        <div class="shop-filters" role="tablist" aria-label="Filter equipment">
+          <button type="button" class="filter-btn active" data-filter="all">All Equipment</button>
+          <button type="button" class="filter-btn" data-filter="Stickers">Stickers</button>
+          <button type="button" class="filter-btn" data-filter="Headgear">Wizard Hats</button>
+        </div>
+
+        <div class="card-grid two-col" id="merch-grid">
+          <!-- Populated from site-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE AUTHOR & COUNCIL SIGNUP -->
+    <section class="section author-section" id="author">
+      <div class="container author-grid">
+        <div class="author-card">
+          <p class="eyebrow">About the Author</p>
+          <h2>Michael J. Maglione</h2>
+          <p>
+            Michael J. Maglione is a New Jersey-based author, IT professional, and lifelong lover of fantasy, magic, and adventure. Inspired by <em>Dungeons &amp; Dragons</em>, classic fantasy literature, and the belief that adventure does not have to end when we grow up, Michael created <em>Modern Merlin Academy</em> to bring a little magic back into everyday life.
+          </p>
+          <p>
+            When he isn’t solving technical problems or building new worlds through Modern Merlin Co., he enjoys spending time with his family, gaming, and chasing fresh creative projects. He believes everyone carries a little magic inside them. Sometimes all it takes is choosing the first step.
+          </p>
+        </div>
+
+        <div class="council-card">
+          <p class="eyebrow">Join the Academy</p>
+          <h3>Get Early Word on Merch Drops &amp; Book Two</h3>
+          <p>
+            Want a heads-up when the first spell stickers, 5-panel hats, and Book Two / Adventure Journal launch? Send a quick note to the Council or follow along on Instagram.
+          </p>
+          <form class="notify-form" id="notify-form">
+            <label for="notify-email" class="sr-only">Your Email</label>
+            <input
+              type="email"
+              id="notify-email"
+              placeholder="Enter your email for drop alerts..."
+              required
+            />
+            <button type="submit" class="btn btn-gold">Notify Me</button>
+          </form>
+          <p class="form-hint" id="notify-hint">
+            Opens your email app addressed to <strong>modernmerlinacademy@gmail.com</strong>—or connect Formspree / MailerLite anytime.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/modernmerlinacademy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              Instagram: @modernmerlinacademy
+            </a>
+            <a href="mailto:modernmerlinacademy@gmail.com" class="social-pill">
+              modernmerlinacademy@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Modern Merlin Academy &amp; Modern Merlin Co.</strong>
+        <span>Choice must remain at the center.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#book">Book One</a>
+        <a href="#quest">Quest 001</a>
+        <a href="#news">News</a>
+        <a href="#shop">Equipment Shop</a>
+        <a href="https://a.co/d/07OVsqXn" target="_blank" rel="noopener noreferrer">Amazon</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Michael J. Maglione • Modern Merlin Co. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Drop Notification Modal -->
+  <div class="modal-backdrop" id="drop-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <p class="eyebrow">First Drop Alert</p>
+      <h3 id="modal-title">Equipment Drop Notification</h3>
+      <p id="modal-desc">
+        This item is currently being forged! Send a quick message so Michael can let you know the moment it’s ready to ship.
+      </p>
+      <div class="modal-actions">
+        <a href="#" id="modal-mailto" class="btn btn-gold">Email Me When It Drops</a>
+        <a
+          href="https://www.instagram.com/modernmerlinacademy/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          Follow @modernmerlinacademy
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
