@@ -20,7 +20,7 @@ window.MODERN_MERLIN_DATA = {
       tag: "Novel",
       title: "The Search for the Chosen One — KDP Print Edition Ready",
       summary:
-        "Twenty chapters, 242 pages, and the official Quest 001 Search Journal bound right into the back of the book. Follow Elias, Finn, Mara, and Charles into the Thornwood and beneath Modern Merlin Academy.",
+        "Twenty chapters, 242 pages, plus a bonus Initiate Record and Quest 001 starter preview bound into the back of the book. Follow Elias, Finn, Mara, and Charles into the Thornwood and beneath Modern Merlin Academy.",
       ctaLabel: "View on Amazon",
       ctaUrl: "https://a.co/d/07OVsqXn",
     },
